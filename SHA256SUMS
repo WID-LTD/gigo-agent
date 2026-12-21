@@ -1,0 +1,6 @@
+21626ab537eb5027a9bf8f146b775e24ae90e04624412b2cd5770e938118e81e  bin/gigo-agent-darwin-amd64
+299c11688e52aa1b148c02393ebe9964675cf74eee72864b6e8c026d90022d1a  bin/gigo-agent-darwin-arm64
+28bc821c1d25b67504e0671d64e8634b0f8b28b99f3265caeba82890a80631db  bin/gigo-agent-linux-amd64
+6d5053b806b091054258dff49f60b48557f9e0e4ba12663601fbf59fabfd4323  bin/gigo-agent-linux-arm64
+7b5b667120d9a0eb66425ab94e54ae8f82e3d85e5898c0fff877f90d531c22aa  bin/gigo-agent-windows-amd64.exe
+bfcc7236cefffad9dc23bebeafd59ab4edc57fde53d622a9643d3206641d7a0d  bin/gigo-agent-windows-arm64.exe
